@@ -1,0 +1,6 @@
+{
+  "name": "Qualidade e Segurança Alimentar",
+  "description": "Plataforma de Qualidade e Segurança Alimentar da Potencial Agro, com canal orientativo de ocorrências, ditado por voz, registro de fotos com data/hora, cockpit da diretoria e controle de acesso para Analista, Especialista, Gerente e Diretor.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
